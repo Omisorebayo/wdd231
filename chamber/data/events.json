@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Lagos Business Networking Forum",
+        "date": "2026-12-03",
+        "time": "10:00 AM",
+        "location": "Victoria Island, Lagos",
+        "description": "Connect with business owners, entrepreneurs, and industry professionals to build valuable business relationships."
+    },
+    {
+        "name": "Small Business Digital Marketing Workshop",
+        "date": "2026-12-10",
+        "time": "11:00 AM",
+        "location": "Ikeja, Lagos",
+        "description": "Learn practical digital marketing strategies to improve your business visibility and reach more customers."
+    },
+    {
+        "name": "Entrepreneurship and Investment Seminar",
+        "date": "2026-12-17",
+        "time": "9:00 AM",
+        "location": "Lekki, Lagos",
+        "description": "Explore business opportunities, investment strategies, and ways to grow sustainable enterprises."
+    }
+]

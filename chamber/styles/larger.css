@@ -4,6 +4,23 @@
 
 @media screen and (min-width: 38rem) {
 
+    /* Home Page Layout */
+    .hero-content {
+        padding: 2rem;
+    }
+
+    .home-content {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 1.5rem;
+    }
+
+    /* Business Spotlights */
+    #spotlight-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
     /* Header */
     header {
         padding: 1rem 2rem;
@@ -62,13 +79,36 @@
         text-align: left;
         padding: 2rem;
     }
+
+    /* Weather Forecast */
+    #forecast-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Current Events */
+    #events-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
+
 
 /* =========================
    Desktop Screen Styles
 ========================= */
 
 @media screen and (min-width: 64rem) {
+
+    /* Home Page Desktop Layout */
+    .home-content {
+        grid-template-columns: 2fr 1fr;
+        gap: 2rem;
+    }
+
+    /* Business Spotlights */
+    #spotlight-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
 
     /* Directory Grid */
     #members.grid-view {
@@ -78,5 +118,10 @@
     /* Main Content */
     main {
         padding: 2.5rem;
+    }
+
+    /* Current Events */
+    #events-container {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
