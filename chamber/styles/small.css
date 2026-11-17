@@ -13,7 +13,7 @@
 
     /* Additional color variables */
     --active-background: #D8F0E9;
-    --shadow-color: rgba(0, 0, 0, 0.08);
+    --shadow-color: #00000014;
 }
 
 /* =========================
@@ -480,10 +480,11 @@ footer p {
 
 .cta-button:hover {
     background-color: var(--primary-color);
-    border-color: var(--primary-color);
+    border-color: var(--accent-color);
     color: var(--card-color);
     transform: translateY(-2px);
 }
+
 
 .cta-button:focus-visible {
     outline: 3px solid var(--accent-color);
