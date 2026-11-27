@@ -7,6 +7,8 @@
     --text-color: #334155;
     --accent-color: #E5B45B;
     --border-color: #D0D0D0;
+    --backdrop-color: rgb(0 0 0 / 55%);
+    --shadow-color: rgb(0 0 0 / 40%);
 }
 
 /* General Reset */
@@ -199,23 +201,40 @@ img {
 }
 
 .course-card {
+    width: 100%;
     min-width: 0;
-    overflow-wrap: anywhere;
-    background-color: var(--card-color);
+    padding: 1.2rem 1rem;
+    background-color: var(--primary-color);
+    color: var(--card-color);
     border: 1px solid var(--border-color);
-    border-left: 5px solid var(--primary-color);
-    border-radius: 8px;
-    padding: 1rem;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
 }
 
 .course-card.completed {
-    background-color: #E8F5E9;
-    border-left-color: var(--secondary-color);
+    background-color: var(--secondary-color);
+    color: var(--card-color);
 }
 
-.course-card h3 {
+.course-card:not(.completed) {
+    background-color: var(--background-color);
     color: var(--primary-color);
-    margin-top: 0;
+    border-color: var(--border-color);
+}
+
+.course-card:hover {
+    background-color: var(--secondary-color);
+    color: var(--card-color);
+}
+
+.course-card:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
 }
 
 /* Credit Total */
@@ -253,4 +272,59 @@ footer a {
 footer p {
     margin: 0.5rem 0;
     overflow-wrap: anywhere;
+}
+
+/* =========================
+   Course Details Modal
+========================= */
+
+#courseDetails {
+    width: 90%;
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--card-color);
+    color: var(--text-color);
+    box-shadow: 0 0 3rem var(--shadow-color);
+    position: relative;
+}
+
+#courseDetails::backdrop {
+    background-color: var(--backdrop-color);
+}
+
+/* Modal Headings */
+#courseDetails h2 {
+    background-color: var(--primary-color);
+    color: var(--card-color);
+    text-align: center;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+#courseDetails h3 {
+    color: var(--primary-color);
+}
+
+/* Close Button */
+#courseDetails button {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--card-color);
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#courseDetails button:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
 }

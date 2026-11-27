@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Information -->
+    <meta name="description"
+        content="Apply for membership with the Lagos Chamber of Commerce. Connect with businesses, explore membership opportunities, and access valuable benefits across Lagos, Nigeria.">
+
+    <meta name="author" content="Kazeem Bayo Omisore">
+
+    <title>Join | Lagos Chamber of Commerce</title>
+
+    <!-- Open Graph Meta Properties -->
+    <meta property="og:title" content="Join | Lagos Chamber of Commerce">
+
+    <meta property="og:description"
+        content="Join the Lagos Chamber of Commerce to connect with businesses, access membership opportunities, and support economic growth across Lagos, Nigeria.">
+
+    <meta property="og:image" content="https://omisorebayo.github.io/wdd231/chamber/images/og-image.jpg">
+
+    <meta property="og:url" content="https://omisorebayo.github.io/wdd231/chamber/join.html">
+
+    <meta property="og:type" content="website">
+
+    <!-- Google Font: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- JavaScript -->
+    <script src="scripts/home.js" defer></script>
+    <script src="scripts/thankyou.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <!-- Site Branding -->
+        <div class="site-branding">
+            <img src="images/dungeon.svg" alt="Lagos Chamber of Commerce logo" width="40" height="40">
+
+            <span>Lagos Chamber of Commerce</span>
+        </div>
+
+        <!-- Hamburger Button -->
+        <button id="nav-button" class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false"
+            aria-controls="nav-bar">
+        </button>
+
+        <!-- Navigation -->
+        <nav id="nav-bar" class="navigation" aria-label="Main navigation">
+
+            <ul class="primaryNav">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="directory.html">Directory</a></li>
+
+                <li>
+                    <a href="join.html" aria-current="page">Join</a>
+                </li>
+
+                <li><a href="discover.html">Discover</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+
+<main class="thankyou-main">
+    <h1>Thank You for Joining Us!</h1>
+
+    <section class="thankyou-section">
+        <h2>Your Membership Application Has Been Received</h2>
+
+        <p>
+            Thank you for your interest in the Lagos Chamber of Commerce.
+            We appreciate your application and look forward to connecting
+            with your business.
+        </p>
+
+        <h2>Application Information</h2>
+
+        <div id="application-details">
+            <p><strong>First Name:</strong> <span id="display-firstName"></span></p>
+            <p><strong>Last Name:</strong> <span id="display-lastName"></span></p>
+            <p><strong>Email Address:</strong> <span id="display-email"></span></p>
+            <p><strong>Mobile Phone:</strong> <span id="display-phone"></span></p>
+            <p><strong>Business/Organization:</strong> <span id="display-organization"></span></p>
+            <p><strong>Application Date:</strong> <span id="display-timestamp"></span></p>
+        </div>
+
+        <p>
+            Thank you for taking this step toward becoming part of
+            Lagos's business community.
+        </p>
+
+        <a href="index.html" class="return-home">Return to Home</a>
+    </section>
+</main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <!-- Chamber Contact Information -->
+        <div class="contact-info">
+
+            <h2>Lagos Chamber of Commerce</h2>
+
+            <p>Lagos, Nigeria</p>
+
+            <p>
+                Email:
+                <a href="mailto:omisorebayo3@gmail.com">
+                    omisorebayo3@gmail.com
+                </a>
+            </p>
+
+            <p>
+                Phone:
+                <a href="tel:+2348101240710">
+                    +234 810 124 0710
+                </a>
+            </p>
+
+        </div>
+
+        <!-- Social Media -->
+        <div class="social-links">
+
+            <a href="https://github.com/omisorebayo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <img src="images/github.svg" alt="" width="32" height="32">
+            </a>
+
+            <a href="https://www.linkedin.com/in/kazeemomisore/" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                <img src="images/linkedin-circle.svg" alt="" width="32" height="32">
+            </a>
+
+            <a href="https://www.instagram.com/kazeem_omisore/" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram">
+                <img src="images/instagram-circle.svg" alt="" width="32" height="32">
+            </a>
+
+        </div>
+
+        <!-- Development Information -->
+        <div class="development-info">
+
+            <p>Kazeem Bayo Omisore</p>
+
+            <p>WDD 231</p>
+
+            <p>
+                &copy; <span id="currentYear"></span>
+                Lagos Chamber of Commerce
+            </p>
+
+            <p>
+                Last Modified:
+                <span id="lastModified"></span>
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -39,6 +39,7 @@ async function getMembers() {
 
         membersContainer.textContent =
             "Unable to load business members.";
+        membersContainer.setAttribute("aria-busy", "false");
 
     }
 }
@@ -52,6 +53,8 @@ function displayMembers(members) {
 
     // Clear the container
     membersContainer.innerHTML = "";
+
+    membersContainer.setAttribute("aria-busy", "false");
 
     // Loop through each business
     members.forEach((member, index) => {

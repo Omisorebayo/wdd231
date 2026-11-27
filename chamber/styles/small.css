@@ -168,6 +168,7 @@ header {
 .view-buttons svg {
     width: 30px;
     height: 30px;
+    fill: currentColor;
 }
 
 .view-buttons button.active,
@@ -185,7 +186,7 @@ header {
 
 #members.grid-view {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
 }
 
@@ -196,6 +197,7 @@ header {
 }
 
 .member-card {
+    min-width: 0;
     background-color: var(--card-color);
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -218,6 +220,7 @@ header {
 
 .member-card p {
     margin-bottom: 0.5rem;
+    overflow-wrap: anywhere;
 }
 
 .member-card a {
@@ -225,6 +228,28 @@ header {
     color: var(--secondary-color);
     font-weight: bold;
     margin: 0.5rem 0;
+    overflow-wrap: anywhere;
+}
+
+/* Directory Loading Placeholders */
+
+.skeleton-card {
+    min-height: 420px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.skeleton-card::before {
+    content: "";
+    display: block;
+    height: 180px;
+    width: 100%;
+    background-color: var(--background-color);
+    border-radius: 6px;
+    margin-bottom: 1rem;
 }
 
 /* List View Cards */
@@ -232,12 +257,12 @@ header {
 #members.list-view .member-card {
     display: flex;
     flex-direction: column;
-    text-align: center;
+    text-align: left;
+    align-items: flex-start;
 }
 
 #members.list-view .member-card img {
-    max-width: 200px;
-    margin: 0 auto 1rem;
+    display: none;
 }
 
 /* =========================
@@ -491,3 +516,271 @@ footer p {
     outline-offset: 4px;
 }
 
+
+/* JOIN PAGE */
+
+/* Main layout */
+.join-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.application-section,
+.membership-section {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.application-section h2,
+.membership-section h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+/* Application form */
+#membership-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#membership-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-weight: 600;
+}
+
+#membership-form input:not([type="hidden"]),
+#membership-form select,
+#membership-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font: inherit;
+}
+
+#membership-form input:focus,
+#membership-form select:focus,
+#membership-form textarea:focus {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 2px;
+}
+
+#membership-form textarea {
+    resize: vertical;
+}
+
+#membership-form input[type="submit"] {
+    background-color: var(--primary-color);
+    color: var(--card-color);
+    border: none;
+    border-radius: 5px;
+    padding: 0.9rem 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#membership-form input[type="submit"]:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Membership cards */
+.membership-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.membership-card {
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--secondary-color);
+    border-radius: 6px;
+    padding: 1.25rem;
+    animation: membershipEntrance 0.65s ease both;
+}
+
+.membership-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.membership-card:nth-child(4) {
+    animation-delay: 0.55s;
+}
+
+.membership-card h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.membership-card p {
+    line-height: 1.5;
+}
+
+.membership-link {
+    display: inline-block;
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-top: 0.5rem;
+    text-decoration: underline;
+}
+
+.membership-link:hover {
+    color: var(--primary-color);
+}
+
+/* Membership card entrance animation */
+/*@keyframes membershipEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Membership card initial fade-in animation */
+.membership-card {
+    opacity: 0;
+    animation: membershipFadeIn 1s ease-in forwards;
+}
+
+@keyframes membershipFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+/* Membership benefit dialogs */
+dialog {
+    width: min(85%, 450px);
+    max-height: 80vh;
+    overflow-y: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    color: var(--text-color);
+    background-color: var(--card-color);
+}
+
+dialog::backdrop {
+    background-color: rgb(0 0 0 / 55%);
+}
+
+dialog h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+dialog li {
+    margin-bottom: 0.6rem;
+    line-height: 1.5;
+}
+
+.close-dialog {
+    background-color: var(--primary-color);
+    color: var(--card-color);
+    border: none;
+    border-radius: 5px;
+    padding: 0.65rem 1.2rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    font: inherit;
+}
+
+.close-dialog:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+    }
+}
+
+
+/* THANK YOU PAGE */
+
+.thankyou-main {
+    max-width: 850px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.thankyou-main>h1 {
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.thankyou-section {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    line-height: 1.7;
+}
+
+.thankyou-section h2 {
+    color: var(--primary-color);
+}
+
+#application-details {
+    background-color: var(--background-color);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 5px;
+    padding: 1rem;
+    margin: 1.5rem 0;
+}
+
+#application-details p {
+    overflow-wrap: anywhere;
+    margin: 0.5rem 0;
+}
+
+.return-home {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--card-color);
+    text-decoration: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+    font-weight: 700;
+}
+
+.return-home:hover {
+    background-color: var(--secondary-color);
+}
