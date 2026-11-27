@@ -10,10 +10,9 @@
     --text-color: #334155;
     --accent-color: #E5B45B;
     --border-color: #D0D0D0;
-
-    /* Additional color variables */
     --active-background: #D8F0E9;
     --shadow-color: #00000014;
+    --overlay-color: #0000008C;
 }
 
 /* =========================
@@ -119,7 +118,9 @@ header {
     border-bottom: 2px solid var(--secondary-color);
 }
 
-/* Home Page */
+/* =========================
+   Home Page
+========================= */
 
 .hero {
     position: relative;
@@ -127,8 +128,6 @@ header {
 
 .hero img {
     width: 100%;
-    height: auto;
-    display: block;
 }
 
 .hero-content {
@@ -162,7 +161,6 @@ header {
     background-color: var(--card-color);
     border: 1px solid var(--secondary-color);
     border-radius: 4px;
-    cursor: pointer;
 }
 
 .view-buttons svg {
@@ -305,9 +303,8 @@ footer p {
     outline-offset: 3px;
 }
 
-
 /* =========================
-   WEATHER SECTION
+   Weather Section
 ========================= */
 
 .weather {
@@ -335,8 +332,6 @@ footer p {
     text-align: center;
 }
 
-
-
 #forecast-container {
     display: grid;
     grid-template-columns: 1fr;
@@ -356,15 +351,12 @@ footer p {
     margin-top: 0;
 }
 
-
-
 .forecast-card p {
     margin: 0.5rem 0;
 }
 
-
 /* =========================
-   WEATHER ICONS
+   Weather Icons
 ========================= */
 
 .weather-icon {
@@ -385,10 +377,8 @@ footer p {
     border-radius: 50%;
 }
 
-
-
 /* =========================
-   BUSINESS SPOTLIGHTS
+   Business Spotlights
 ========================= */
 
 .spotlights {
@@ -436,7 +426,6 @@ footer p {
 .spotlight-card a {
     color: var(--secondary-color);
     font-weight: 600;
-    text-decoration: none;
 }
 
 .spotlight-card a:hover {
@@ -444,7 +433,7 @@ footer p {
 }
 
 /* =========================
-   CURRENT EVENTS
+   Current Events
 ========================= */
 
 .events {
@@ -484,7 +473,7 @@ footer p {
 }
 
 /* =========================
-   HERO CALL TO ACTION
+   Hero Call to Action
 ========================= */
 
 .cta-button {
@@ -495,7 +484,6 @@ footer p {
     color: var(--card-color);
     font-size: 1rem;
     font-weight: 700;
-    text-decoration: none;
     border: 2px solid var(--secondary-color);
     border-radius: 6px;
     transition: background-color 0.3s ease,
@@ -510,16 +498,17 @@ footer p {
     transform: translateY(-2px);
 }
 
-
 .cta-button:focus-visible {
     outline: 3px solid var(--accent-color);
     outline-offset: 4px;
 }
 
+/* =========================
+   Join Page
+========================= */
 
-/* JOIN PAGE */
+/* Main Layout */
 
-/* Main layout */
 .join-container {
     display: flex;
     flex-direction: column;
@@ -541,7 +530,8 @@ footer p {
     margin-top: 0;
 }
 
-/* Application form */
+/* Application Form */
+
 #membership-form {
     display: flex;
     flex-direction: column;
@@ -559,13 +549,11 @@ footer p {
 #membership-form select,
 #membership-form textarea {
     width: 100%;
-    box-sizing: border-box;
     padding: 0.75rem;
     border: 1px solid var(--border-color);
     border-radius: 5px;
     background-color: var(--background-color);
     color: var(--text-color);
-    font: inherit;
 }
 
 #membership-form input:focus,
@@ -593,7 +581,8 @@ footer p {
     background-color: var(--secondary-color);
 }
 
-/* Membership cards */
+/* Membership Cards */
+
 .membership-cards {
     display: grid;
     grid-template-columns: 1fr;
@@ -607,23 +596,7 @@ footer p {
     border-radius: 6px;
     padding: 1.25rem;
     opacity: 0;
-    animation: membershipEntrance 0.65s ease both;
-}
-
-.membership-card:nth-child(1) {
-    animation-delay: 0.1s;
-}
-
-.membership-card:nth-child(2) {
-    animation-delay: 0.25s;
-}
-
-.membership-card:nth-child(3) {
-    animation-delay: 0.4s;
-}
-
-.membership-card:nth-child(4) {
-    animation-delay: 0.55s;
+    animation: membershipFadeIn 1s ease-in forwards;
 }
 
 .membership-card h3 {
@@ -647,21 +620,7 @@ footer p {
     color: var(--primary-color);
 }
 
-/* Membership card entrance animation */
-/*@keyframes membershipEntrance {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* Membership card initial fade-in animation */
-
+/* Membership Card Fade-in Animation */
 
 @keyframes membershipFadeIn {
     from {
@@ -673,7 +632,8 @@ footer p {
     }
 }
 
-/* Respect reduced-motion preferences */
+/* Respect Reduced-motion Preferences */
+
 @media (prefers-reduced-motion: reduce) {
     .membership-card {
         animation: none;
@@ -681,7 +641,8 @@ footer p {
     }
 }
 
-/* Membership benefit dialogs */
+/* Membership Benefit Dialogs */
+
 dialog {
     width: min(85%, 450px);
     max-height: 80vh;
@@ -694,7 +655,7 @@ dialog {
 }
 
 dialog::backdrop {
-    background-color: rgb(0 0 0 / 55%);
+    background-color: var(--overlay-color);
 }
 
 dialog h2 {
@@ -714,23 +675,15 @@ dialog li {
     border-radius: 5px;
     padding: 0.65rem 1.2rem;
     margin-top: 1rem;
-    cursor: pointer;
-    font: inherit;
 }
 
 .close-dialog:hover {
     background-color: var(--secondary-color);
 }
 
-/* Respect visitors who prefer reduced motion */
-@media (prefers-reduced-motion: reduce) {
-    .membership-card {
-        animation: none;
-    }
-}
-
-
-/* THANK YOU PAGE */
+/* =========================
+   Thank You Page
+========================= */
 
 .thankyou-main {
     max-width: 850px;
@@ -772,7 +725,6 @@ dialog li {
     display: inline-block;
     background-color: var(--primary-color);
     color: var(--card-color);
-    text-decoration: none;
     padding: 0.75rem 1.25rem;
     border-radius: 5px;
     margin-top: 1rem;
