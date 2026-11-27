@@ -606,6 +606,7 @@ footer p {
     border-left: 5px solid var(--secondary-color);
     border-radius: 6px;
     padding: 1.25rem;
+    opacity: 0;
     animation: membershipEntrance 0.65s ease both;
 }
 
@@ -660,10 +661,7 @@ footer p {
 }
 
 /* Membership card initial fade-in animation */
-.membership-card {
-    opacity: 0;
-    animation: membershipFadeIn 1s ease-in forwards;
-}
+
 
 @keyframes membershipFadeIn {
     from {
