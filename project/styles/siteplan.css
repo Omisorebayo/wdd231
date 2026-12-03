@@ -1,0 +1,215 @@
+/* =================================
+   Naija Budget Kitchen Site Plan
+   Color Scheme and Typography
+================================= */
+
+:root {
+    --primary-color: #176B45;
+    --background-color: #FFF8E7;
+    --accent-color: #D97736;
+    --text-color: #333333;
+    --card-color: #FFFFFF;
+    --border-color: #D0D0D0;
+}
+
+/* General Reset */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: "Roboto", sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--card-color);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--card-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 2rem auto;
+}
+
+/* Sections */
+section {
+    background-color: var(--card-color);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid var(--accent-color);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2,
+h3 {
+    color: var(--primary-color);
+    font-family: "Poppins", sans-serif;
+}
+
+h2 {
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-top: 0.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+code {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+/* Color Scheme Examples */
+.color-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.color-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.color-item h3 {
+    margin: 0;
+}
+
+.color-item p {
+    margin: 0.25rem 0 0;
+}
+
+.color-sample {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+.primary-sample {
+    background-color: #176B45;
+}
+
+.cream-sample {
+    background-color: #FFF8E7;
+}
+
+.accent-sample {
+    background-color: #D97736;
+}
+
+.text-sample {
+    background-color: #333333;
+}
+
+/* Typography Examples */
+.font-example {
+    padding: 1rem;
+    margin: 1rem 0;
+    background-color: var(--background-color);
+    border-radius: 6px;
+}
+
+.poppins-example {
+    font-family: "Poppins", sans-serif;
+}
+
+.roboto-example {
+    font-family: "Roboto", sans-serif;
+}
+
+/* Wireframes */
+.wireframe-section {
+    margin-top: 1.5rem;
+}
+
+figure {
+    margin: 1rem 0 2rem;
+    padding: 1rem;
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid var(--border-color);
+}
+
+figcaption {
+    margin-top: 0.75rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--card-color);
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer p {
+    margin: 0.25rem;
+}
+
+/* Larger Screens */
+@media screen and (min-width: 38rem) {
+    main {
+        width: 85%;
+    }
+
+    .color-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto;
+    }
+}
