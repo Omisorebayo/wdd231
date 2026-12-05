@@ -141,6 +141,22 @@ header {
     padding: 1rem;
 }
 
+/* BREADCRUMB WAYFINDING */
+.breadcrumb {
+    margin: 1rem 0;
+    font-size: 0.9rem;
+}
+
+.breadcrumb a {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+.breadcrumb span[aria-current="page"] {
+    color: var(--text-color);
+    font-weight: 700;
+}
+
 /* =========================
    Directory Page
 ========================= */

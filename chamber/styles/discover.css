@@ -1,0 +1,200 @@
+/* DISCOVER PAGE */
+
+.discover-intro,
+.discover-places {
+    margin: 2rem 0;
+}
+
+/* VISITOR MESSAGE */
+
+.visit-information {
+    background-color: var(--active-background);
+    border-left: 4px solid var(--secondary-color);
+    padding: 0.75rem 1rem;
+    margin: 1.5rem 0;
+    border-radius: 4px;
+}
+
+.visit-information p {
+    margin: 0;
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+/* SMALL SCREENS: 320px - 640px */
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "place1"
+        "place2"
+        "place3"
+        "place4"
+        "place5"
+        "place6"
+        "place7"
+        "place8";
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.discover-card:nth-child(1) {
+    grid-area: place1;
+}
+
+.discover-card:nth-child(2) {
+    grid-area: place2;
+}
+
+.discover-card:nth-child(3) {
+    grid-area: place3;
+}
+
+.discover-card:nth-child(4) {
+    grid-area: place4;
+}
+
+.discover-card:nth-child(5) {
+    grid-area: place5;
+}
+
+.discover-card:nth-child(6) {
+    grid-area: place6;
+}
+
+.discover-card:nth-child(7) {
+    grid-area: place7;
+}
+
+.discover-card:nth-child(8) {
+    grid-area: place8;
+}
+
+.discover-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "title"
+        "image"
+        "content"
+        "button";
+    gap: 0.75rem;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px var(--shadow-color);
+}
+
+.discover-card h2 {
+    grid-area: title;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.discover-card figure {
+    grid-area: image;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.discover-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.discover-card-content {
+    grid-area: content;
+}
+
+.discover-card address {
+    color: var(--text-color);
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.discover-card p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+.discover-card p:not(.expanded) {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.discover-card button {
+    grid-area: button;
+    background-color: var(--primary-color);
+    color: var(--card-color);
+    border: none;
+    border-radius: 5px;
+    padding: 0.7rem 1rem;
+    cursor: pointer;
+}
+
+.discover-card button:hover {
+    background-color: var(--secondary-color);
+}
+
+.discover-card button:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+/* MEDIUM SCREENS: 641px - 1024px */
+
+@media screen and (min-width: 641px) {
+    .discover-card {
+        grid-template-columns: 40% 1fr;
+        grid-template-areas:
+            "image title"
+            "image content"
+            "image button";
+        align-items: stretch;
+    }
+
+    .discover-card figure {
+        height: 100%;
+    }
+
+    .discover-card img {
+        height: 100%;
+        min-height: 180px;
+    }
+}
+
+/* LARGE SCREENS: 1025px AND ABOVE */
+
+@media screen and (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "place1 place2"
+            "place3 place4"
+            "place5 place6"
+            "place7 place8";
+    }
+
+
+/* IMAGE HOVER EFFECT - TABLET AND DESKTOP */
+
+    @media screen and (min-width: 641px) {
+        .discover-card img {
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .discover-card img:hover {
+            transform: scale(1.05);
+        }
+    }
+}
+
