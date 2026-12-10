@@ -18,7 +18,9 @@ export function getFavourites() {
     }
 
     try {
-        return JSON.parse(savedFavourites);
+        const favourites = JSON.parse(savedFavourites);
+
+        return Array.isArray(favourites) ? favourites : [];
     } catch (error) {
         console.error("Unable to read favourite recipes:", error);
         return [];

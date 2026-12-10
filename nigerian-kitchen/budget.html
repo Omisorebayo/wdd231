@@ -54,7 +54,7 @@
                 <span>Naija Budget Kitchen</span>
             </a>
 
-            <button class="menu-button" id="menu-button" aria-label="Open navigation menu" aria-expanded="false"
+            <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
                 aria-controls="primary-nav">
                 <span class="menu-icon" aria-hidden="true"></span>
             </button>
@@ -271,12 +271,12 @@
 
                     <p>
                         Complete the form to see your meal-planning
-                        details on this page.
+                        details on the confirmation page.
                     </p>
 
                 </div>
 
-                <form class="meal-planner-form" id="meal-planner-form" action="budget.html" method="get">
+                <form id="meal-planner-form" action="thankyou.html" method="get">
 
                     <div class="form-group">
                         <label for="planner-name">Your name</label>
@@ -337,24 +337,8 @@
             </div>
 
         </section>
-
-        <!-- Meal Plan Submission Result -->
-        <section class="meal-plan-result-section section-container" id="meal-plan-result" aria-live="polite" hidden>
-
-            <div class="section-heading">
-                <p class="section-label">Your Planning Summary</p>
-                <h2>Your Meal Plan Details</h2>
-
-                <p>
-                    Here are the details you submitted.
-                </p>
-            </div>
-
-            <div class="meal-plan-result-content" id="meal-plan-result-content">
-                <!-- JavaScript will display submitted form details here. -->
-            </div>
-
-        </section>
+    
+        
 
         <!-- Cooking Tips -->
         <section class="cooking-tips section-container">

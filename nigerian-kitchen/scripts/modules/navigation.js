@@ -38,8 +38,12 @@ export function initializeNavigation() {
 
     // Close menu when Escape key is pressed
     document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") {
+        if (
+            event.key === "Escape" &&
+            menuButton.getAttribute("aria-expanded") === "true"
+        ) {
             closeMenu();
+            menuButton.focus();
         }
     });
 

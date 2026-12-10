@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Information -->
+    <meta name="description" content="Review your submitted meal planning details with Naija Budget Kitchen.">
+
+    <meta name="author" content="Kazeem Bayo Omisore">
+
+    <!-- Open Graph Meta Information -->
+    <meta property="og:title" content="Meal Plan Confirmation | Naija Budget Kitchen">
+    <meta property="og:description" content="Review your meal planning details and organise your Nigerian food budget.">
+    <meta property="og:type" content="website">
+
+    <title>Meal Plan Confirmation | Naija Budget Kitchen</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/thankyou.js"></script>
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a class="site-logo" href="index.html" aria-label="Naija Budget Kitchen home">
+                <img src="images/favicon.svg" alt="" width="45" height="45">
+                <span>Naija Budget Kitchen</span>
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="primary-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="recipes.html">Recipes</a>
+                    </li>
+                    <li>
+                        <a href="budget.html" aria-current="page">Budget Kitchen</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Page Introduction -->
+        <section class="page-hero budget-hero">
+
+            <div class="page-hero-content">
+                <p class="hero-label">Your Meal Planning Summary</p>
+
+                <h1>Meal Plan Confirmation</h1>
+
+                <p>
+                    Your submitted details are displayed below.
+                    Use this summary to organise your household food budget.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb section-container" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="budget.html">Budget Kitchen</a></li>
+                <li aria-current="page">Meal Plan Confirmation</li>
+            </ol>
+        </nav>
+
+        <!-- Submitted Meal Plan Details -->
+        <section class="meal-plan-result-section section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Your Planning Summary</p>
+
+                <h2 id="confirmation-heading">Your Meal Plan Details</h2>
+
+                <p id="confirmation-message" aria-live="polite">
+                    Your submitted information will appear below.
+                </p>
+            </div>
+
+            <div class="meal-plan-result-content" id="meal-plan-result-content">
+                <!-- JavaScript displays the submitted form details here. -->
+            </div>
+
+            <div class="confirmation-actions">
+                <a class="button button-primary" href="budget.html">
+                    Return to Budget Kitchen
+                </a>
+
+                <a class="button button-secondary" href="recipes.html">
+                    Explore Recipes
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- About the Website -->
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="images/favicon.svg" alt="Naija Budget Kitchen logo" width="45" height="45">
+                    <span>Naija Budget Kitchen</span>
+                </a>
+
+                <p>
+                    Helping you prepare delicious Nigerian meals without
+                    overspending. Discover affordable recipes, practical
+                    cooking tips, and budget-friendly meal ideas.
+                </p>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+
+                <h2>Quick Links</h2>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Explore Recipes</a></li>
+                    <li><a href="budget.html">Budget Kitchen</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Contact and Project Information -->
+            <div class="footer-contact">
+
+                <h2>Project Information</h2>
+
+                <p><strong>Project:</strong> Naija Budget Kitchen</p>
+
+                <p><strong>Course:</strong> WDD 131 – Dynamic Web Fundamentals</p>
+
+                <p><strong>Institution:</strong> BYU-Idaho</p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:omisorebayo3@gmail.com">
+                        omisorebayo3@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Naija Budget Kitchen. All rights reserved.
+            </p>
+
+            <p>Designed by Kazeem Bayo Omisore</p>
+
+            <p>WDD 131 – Dynamic Web Fundamentals | BYU-Idaho</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

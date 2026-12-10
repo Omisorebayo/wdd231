@@ -9,7 +9,13 @@ const budgetPeriod = document.querySelector("#budget-period");
 const calculatorResult = document.querySelector("#calculator-result");
 const budgetSummary = document.querySelector("#budget-summary");
 
-if (budgetForm) {
+if (
+    budgetForm &&
+    availableBudget &&
+    budgetPeriod &&
+    calculatorResult &&
+    budgetSummary
+) {
     budgetForm.addEventListener("submit", (event) => {
         event.preventDefault();
 
@@ -40,12 +46,12 @@ if (budgetForm) {
     });
 }
 
+
 // ========================================
 // BUDGET MEAL SUGGESTIONS
 // ========================================
 
 const budgetMealContainer = document.querySelector("#budget-meal-container");
-
 
 const budgetMeals = [
     {
@@ -112,17 +118,39 @@ function displayBudgetMeals(meals) {
         const mealContent = document.createElement("div");
         mealContent.classList.add("budget-meal-content");
 
-        mealContent.innerHTML = `
-            <h3>${meal.name}</h3>
-            <p>${meal.description}</p>
-            <p class="recipe-meta">
-                <strong>Estimated cost:</strong>
-                ₦${meal.estimatedCost.toLocaleString("en-NG")}
-            </p>
-            <p>
-                <strong>Servings:</strong> ${meal.servings}
-            </p>
-        `;
+        const heading = document.createElement("h3");
+        heading.textContent = meal.name;
+
+        const description = document.createElement("p");
+        description.textContent = meal.description;
+
+        const cost = document.createElement("p");
+        cost.classList.add("recipe-meta");
+
+        const costLabel = document.createElement("strong");
+        costLabel.textContent = "Estimated cost: ";
+
+        cost.appendChild(costLabel);
+        cost.appendChild(
+            document.createTextNode(
+                `₦${meal.estimatedCost.toLocaleString("en-NG")}`
+            )
+        );
+
+        const servings = document.createElement("p");
+
+        const servingsLabel = document.createElement("strong");
+        servingsLabel.textContent = "Servings: ";
+
+        servings.appendChild(servingsLabel);
+        servings.appendChild(
+            document.createTextNode(String(meal.servings))
+        );
+
+        mealContent.appendChild(heading);
+        mealContent.appendChild(description);
+        mealContent.appendChild(cost);
+        mealContent.appendChild(servings);
 
         mealCard.appendChild(image);
         mealCard.appendChild(mealContent);
@@ -134,69 +162,35 @@ function displayBudgetMeals(meals) {
 
 displayBudgetMeals(budgetMeals);
 
+
 // ========================================
-// MEAL PLANNER FORM
+// MEAL PLANNER FORM VALIDATION
 // ========================================
 
 const mealPlannerForm = document.querySelector("#meal-planner-form");
-const mealPlanResult = document.querySelector("#meal-plan-result");
-const mealPlanResultContent = document.querySelector("#meal-plan-result-content");
-
-// Read submitted form information from the URL
-function displayMealPlan() {
-    if (!mealPlanResult || !mealPlanResultContent) return;
-
-    const urlParameters = new URLSearchParams(window.location.search);
-
-    if (!urlParameters.has("name")) return;
-
-    const name = urlParameters.get("name") || "";
-    const household = urlParameters.get("household") || "";
-    const weeklyBudget = urlParameters.get("weeklyBudget") || "";
-    const mealPreference = urlParameters.get("mealPreference") || "";
-    const notes = urlParameters.get("notes") || "";
-
-    const details = [
-        ["Name", name],
-        ["Household size", household],
-        ["Weekly budget", `₦${Number(weeklyBudget).toLocaleString("en-NG")}`],
-        ["Meal preference", mealPreference],
-        ["Additional notes", notes]
-    ];
-
-    mealPlanResultContent.innerHTML = "";
-
-    details.forEach(([label, value]) => {
-        const paragraph = document.createElement("p");
-
-        const strong = document.createElement("strong");
-        strong.textContent = `${label}: `;
-
-        paragraph.appendChild(strong);
-        paragraph.appendChild(document.createTextNode(value));
-
-        mealPlanResultContent.appendChild(paragraph);
-    });
-
-    mealPlanResult.hidden = false;
-}
 
 if (mealPlannerForm) {
-    mealPlannerForm.addEventListener("submit", (event) => {
-        const weeklyBudgetInput = mealPlannerForm.querySelector(
-            '[name="weeklyBudget"]'
-        );
+    const weeklyBudgetInput = mealPlannerForm.querySelector(
+        '[name="weeklyBudget"]'
+    );
 
-        if (weeklyBudgetInput && Number(weeklyBudgetInput.value) <= 0) {
-            event.preventDefault();
-            weeklyBudgetInput.setCustomValidity(
-                "Please enter a weekly budget greater than zero."
-            );
-            weeklyBudgetInput.reportValidity();
-        } else if (weeklyBudgetInput) {
+    if (weeklyBudgetInput) {
+        weeklyBudgetInput.addEventListener("input", () => {
             weeklyBudgetInput.setCustomValidity("");
-        }
-    });
-}
+        });
 
-displayMealPlan();
+        mealPlannerForm.addEventListener("submit", (event) => {
+
+            if (Number(weeklyBudgetInput.value) <= 0) {
+                event.preventDefault();
+
+                weeklyBudgetInput.setCustomValidity(
+                    "Please enter a weekly budget greater than zero."
+                );
+
+                weeklyBudgetInput.reportValidity();
+            }
+
+        });
+    }
+}
