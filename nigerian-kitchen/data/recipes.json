@@ -1,0 +1,428 @@
+[
+    {
+        "id": "jollof-rice",
+        "name": "Nigerian Jollof Rice",
+        "category": "rice",
+        "image": "images/recipes/jollof-rice.webp",
+        "description": "A popular Nigerian rice dish cooked in a rich tomato and pepper sauce with delicious spices.",
+        "prepTime": 20,
+        "cookTime": 40,
+        "servings": 4,
+        "estimatedCost": 4500,
+        "ingredients": [
+            "3 cups of rice",
+            "4 fresh tomatoes",
+            "2 red bell peppers",
+            "1 onion",
+            "Tomato paste",
+            "Vegetable oil",
+            "Seasoning cubes",
+            "Salt and curry powder"
+        ],
+        "instructions": [
+            "Wash the rice and set aside.",
+            "Blend the tomatoes, peppers and onion.",
+            "Heat vegetable oil and fry the tomato paste.",
+            "Add the blended pepper mixture and seasonings.",
+            "Add water and bring the sauce to a boil.",
+            "Add the rice, cover and cook until tender.",
+            "Allow the rice to steam before serving."
+        ]
+    },
+    {
+        "id": "coconut-rice",
+        "name": "Coconut Rice",
+        "category": "rice",
+        "image": "images/recipes/coconut-rice.webp",
+        "description": "A fragrant rice dish prepared with coconut milk, vegetables and simple seasonings.",
+        "prepTime": 15,
+        "cookTime": 35,
+        "servings": 4,
+        "estimatedCost": 4000,
+        "ingredients": [
+            "3 cups of rice",
+            "1 cup coconut milk",
+            "1 onion",
+            "Fresh pepper",
+            "Vegetable oil",
+            "Seasoning cubes",
+            "Salt"
+        ],
+        "instructions": [
+            "Wash the rice thoroughly.",
+            "Prepare the coconut milk and pepper mixture.",
+            "Heat oil and sauté the onions.",
+            "Add coconut milk, water and seasonings.",
+            "Add rice and stir gently.",
+            "Cover and cook until the rice is tender."
+        ]
+    },
+    {
+        "id": "fried-rice",
+        "name": "Nigerian Fried Rice",
+        "category": "rice",
+        "image": "images/recipes/fried-rice.webp",
+        "description": "Colourful fried rice made with vegetables, seasoning and cooked rice.",
+        "prepTime": 20,
+        "cookTime": 25,
+        "servings": 4,
+        "estimatedCost": 5000,
+        "ingredients": [
+            "3 cups of cooked rice",
+            "Carrots",
+            "Green beans",
+            "Sweet corn",
+            "Green pepper",
+            "Onion",
+            "Vegetable oil",
+            "Curry powder and seasoning"
+        ],
+        "instructions": [
+            "Cook the rice until just tender.",
+            "Wash and chop all the vegetables.",
+            "Heat oil in a pan.",
+            "Add onions and vegetables and stir-fry.",
+            "Add curry powder and seasoning.",
+            "Add the cooked rice and mix thoroughly.",
+            "Cook for a few minutes and serve."
+        ]
+    },
+    {
+        "id": "white-rice-stew",
+        "name": "White Rice and Tomato Stew",
+        "category": "rice",
+        "image": "images/recipes/white-rice-stew.webp",
+        "description": "Simple boiled rice served with a homemade Nigerian tomato and pepper stew.",
+        "prepTime": 15,
+        "cookTime": 35,
+        "servings": 4,
+        "estimatedCost": 4200,
+        "ingredients": [
+            "3 cups of rice",
+            "5 tomatoes",
+            "2 red bell peppers",
+            "1 onion",
+            "Vegetable oil",
+            "Seasoning cubes",
+            "Salt"
+        ],
+        "instructions": [
+            "Wash and boil the rice until tender.",
+            "Blend the tomatoes, peppers and onion.",
+            "Heat oil and cook the blended mixture.",
+            "Add seasoning and salt.",
+            "Simmer until the stew thickens.",
+            "Serve the stew with the boiled rice."
+        ]
+    },
+    {
+        "id": "egusi-soup",
+        "name": "Egusi Soup",
+        "category": "soups",
+        "image": "images/recipes/egusi-soup.webp",
+        "description": "A traditional Nigerian soup prepared with ground melon seeds, vegetables and seasoning.",
+        "prepTime": 20,
+        "cookTime": 45,
+        "servings": 5,
+        "estimatedCost": 6500,
+        "ingredients": [
+            "2 cups ground egusi",
+            "Vegetable leaves",
+            "Palm oil",
+            "Onion",
+            "Pepper",
+            "Seasoning cubes",
+            "Salt"
+        ],
+        "instructions": [
+            "Mix the ground egusi with a little water.",
+            "Heat palm oil in a pot.",
+            "Add onions and pepper.",
+            "Add the egusi mixture and allow it to cook.",
+            "Add water and seasonings.",
+            "Add the vegetables and simmer until ready."
+        ]
+    },
+    {
+        "id": "okra-soup",
+        "name": "Okra Soup",
+        "category": "soups",
+        "image": "images/recipes/okra-soup.webp",
+        "description": "A light and delicious Nigerian soup made with fresh okra and simple ingredients.",
+        "prepTime": 15,
+        "cookTime": 25,
+        "servings": 4,
+        "estimatedCost": 4000,
+        "ingredients": [
+            "Fresh okra",
+            "Palm oil",
+            "Fresh pepper",
+            "Onion",
+            "Seasoning cubes",
+            "Salt",
+            "Water"
+        ],
+        "instructions": [
+            "Wash and chop the okra.",
+            "Boil water in a pot.",
+            "Add pepper, onions and seasoning.",
+            "Add palm oil and chopped okra.",
+            "Stir and cook briefly.",
+            "Adjust the seasoning and serve."
+        ]
+    },
+    {
+        "id": "vegetable-soup",
+        "name": "Nigerian Vegetable Soup",
+        "category": "soups",
+        "image": "images/recipes/vegetable-soup.webp",
+        "description": "A nutritious Nigerian vegetable soup prepared with leafy greens and traditional seasonings.",
+        "prepTime": 20,
+        "cookTime": 35,
+        "servings": 5,
+        "estimatedCost": 6000,
+        "ingredients": [
+            "Pumpkin leaves",
+            "Waterleaf",
+            "Palm oil",
+            "Pepper",
+            "Onion",
+            "Seasoning cubes",
+            "Salt"
+        ],
+        "instructions": [
+            "Wash and slice the vegetables.",
+            "Heat palm oil in a pot.",
+            "Add pepper and onions.",
+            "Add the tougher vegetables first.",
+            "Add the remaining vegetables.",
+            "Season and cook briefly until ready."
+        ]
+    },
+    {
+        "id": "ogbono-soup",
+        "name": "Ogbono Soup",
+        "category": "soups",
+        "image": "images/recipes/ogbono-soup.webp",
+        "description": "A traditional Nigerian soup made with ground ogbono seeds and palm oil.",
+        "prepTime": 15,
+        "cookTime": 40,
+        "servings": 5,
+        "estimatedCost": 6000,
+        "ingredients": [
+            "1 cup ground ogbono",
+            "Palm oil",
+            "Fresh pepper",
+            "Onion",
+            "Seasoning cubes",
+            "Salt",
+            "Water"
+        ],
+        "instructions": [
+            "Mix the ground ogbono with palm oil.",
+            "Heat water in a pot.",
+            "Add the ogbono mixture and stir.",
+            "Add pepper, onions and seasonings.",
+            "Allow the soup to cook while stirring occasionally.",
+            "Adjust the consistency and serve."
+        ]
+    },
+    {
+        "id": "akara",
+        "name": "Akara and Pap",
+        "category": "breakfast",
+        "image": "images/recipes/akara.webp",
+        "description": "Crispy Nigerian bean cakes served with warm pap for a satisfying breakfast.",
+        "prepTime": 30,
+        "cookTime": 20,
+        "servings": 4,
+        "estimatedCost": 2500,
+        "ingredients": [
+            "2 cups peeled beans",
+            "1 onion",
+            "Fresh pepper",
+            "Salt",
+            "Vegetable oil",
+            "Pap"
+        ],
+        "instructions": [
+            "Soak and peel the beans.",
+            "Blend the beans with pepper and onion.",
+            "Add salt and mix until fluffy.",
+            "Heat vegetable oil in a frying pan.",
+            "Scoop the mixture into the hot oil.",
+            "Fry until golden brown.",
+            "Serve with warm pap."
+        ]
+    },
+    {
+        "id": "yam-egg",
+        "name": "Yam and Egg Sauce",
+        "category": "breakfast",
+        "image": "images/recipes/yam-egg.webp",
+        "description": "Boiled yam served with a tasty egg sauce made with tomatoes, pepper and onions.",
+        "prepTime": 10,
+        "cookTime": 25,
+        "servings": 2,
+        "estimatedCost": 2500,
+        "ingredients": [
+            "Half tuber of yam",
+            "3 eggs",
+            "2 tomatoes",
+            "1 onion",
+            "Fresh pepper",
+            "Vegetable oil",
+            "Salt"
+        ],
+        "instructions": [
+            "Peel and cut the yam into pieces.",
+            "Boil the yam with salt until tender.",
+            "Chop the tomatoes, pepper and onions.",
+            "Heat oil and fry the vegetables.",
+            "Beat the eggs and pour into the pan.",
+            "Stir gently until cooked.",
+            "Serve with the boiled yam."
+        ]
+    },
+    {
+        "id": "plantain-egg",
+        "name": "Fried Plantain and Eggs",
+        "category": "breakfast",
+        "image": "images/recipes/plantain-egg.webp",
+        "description": "Sweet fried plantain paired with a simple Nigerian-style egg preparation.",
+        "prepTime": 10,
+        "cookTime": 15,
+        "servings": 2,
+        "estimatedCost": 2200,
+        "ingredients": [
+            "2 ripe plantains",
+            "3 eggs",
+            "1 tomato",
+            "1 onion",
+            "Fresh pepper",
+            "Vegetable oil",
+            "Salt"
+        ],
+        "instructions": [
+            "Peel and slice the plantains.",
+            "Heat oil and fry the plantain until golden.",
+            "Chop the tomato, pepper and onion.",
+            "Beat the eggs with salt.",
+            "Fry the vegetables and add the eggs.",
+            "Cook until set and serve with plantain."
+        ]
+    },
+    {
+        "id": "beans-porridge",
+        "name": "Beans Porridge",
+        "category": "beans",
+        "image": "images/recipes/beans-porridge.webp",
+        "description": "A filling Nigerian meal made with beans, palm oil, pepper and simple seasonings.",
+        "prepTime": 15,
+        "cookTime": 60,
+        "servings": 5,
+        "estimatedCost": 3500,
+        "ingredients": [
+            "2 cups brown beans",
+            "Palm oil",
+            "1 onion",
+            "Fresh pepper",
+            "Seasoning cubes",
+            "Salt",
+            "Water"
+        ],
+        "instructions": [
+            "Pick and wash the beans.",
+            "Boil the beans until they become soft.",
+            "Add chopped onions and pepper.",
+            "Add palm oil and seasoning.",
+            "Stir and allow the mixture to simmer.",
+            "Cook until the porridge thickens."
+        ]
+    },
+    {
+        "id": "ewa-agoyin",
+        "name": "Ewa Agoyin",
+        "category": "beans",
+        "image": "images/recipes/ewa-agoyin.webp",
+        "description": "Soft mashed beans served with a rich, spicy Nigerian pepper sauce.",
+        "prepTime": 15,
+        "cookTime": 70,
+        "servings": 4,
+        "estimatedCost": 4000,
+        "ingredients": [
+            "2 cups brown beans",
+            "Dried pepper",
+            "Onion",
+            "Palm oil",
+            "Salt",
+            "Seasoning cubes"
+        ],
+        "instructions": [
+            "Wash and boil the beans until very soft.",
+            "Mash the cooked beans lightly.",
+            "Soak the dried pepper and blend or grind it.",
+            "Heat palm oil and add chopped onions.",
+            "Add the pepper and cook slowly.",
+            "Season the sauce and serve with the beans."
+        ]
+    },
+    {
+        "id": "amala-ewedu",
+        "name": "Amala and Ewedu",
+        "category": "swallow",
+        "image": "images/recipes/amala-ewedu.webp",
+        "description": "A popular Yoruba meal featuring smooth amala served with ewedu soup.",
+        "prepTime": 15,
+        "cookTime": 25,
+        "servings": 3,
+        "estimatedCost": 3500,
+        "ingredients": [
+            "Yam flour",
+            "Fresh ewedu leaves",
+            "Locust beans",
+            "Ground crayfish",
+            "Pepper",
+            "Salt",
+            "Water"
+        ],
+        "instructions": [
+            "Wash the ewedu leaves.",
+            "Boil the leaves with a little water.",
+            "Blend or whisk until smooth.",
+            "Add locust beans, crayfish and seasoning.",
+            "Boil water in another pot.",
+            "Gradually add yam flour while stirring.",
+            "Cook until smooth and serve with ewedu."
+        ]
+    },
+    {
+        "id": "eba-egusi",
+        "name": "Eba and Egusi Soup",
+        "category": "swallow",
+        "image": "images/recipes/eba-egusi.webp",
+        "description": "A satisfying Nigerian combination of garri swallow and richly prepared egusi soup.",
+        "prepTime": 15,
+        "cookTime": 40,
+        "servings": 4,
+        "estimatedCost": 5000,
+        "ingredients": [
+            "2 cups garri",
+            "Ground egusi",
+            "Palm oil",
+            "Pepper",
+            "Vegetable leaves",
+            "Onion",
+            "Seasoning cubes",
+            "Water"
+        ],
+        "instructions": [
+            "Prepare the egusi soup with pepper and palm oil.",
+            "Add the vegetables and seasonings.",
+            "Bring water to a boil in another pot.",
+            "Gradually add garri while stirring.",
+            "Mix until the eba becomes smooth.",
+            "Serve the eba with egusi soup."
+        ]
+    }
+]

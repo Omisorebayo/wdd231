@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Information -->
+    <meta name="description"
+        content="Discover affordable Nigerian recipes, explore delicious meals, and plan your food budget with Naija Budget Kitchen.">
+
+    <meta name="author" content="Kazeem Bayo Omisore">
+
+    <!-- Open Graph Meta Information -->
+    <meta property="og:title" content="Naija Budget Kitchen | Eat Well, Spend Wisely">
+    <meta property="og:description"
+        content="Explore affordable Nigerian recipes and practical tips for cooking delicious meals on a budget.">
+    <meta property="og:type" content="website">
+
+    <title>Naija Budget Kitchen | Affordable Nigerian Recipes</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a class="site-logo" href="index.html" aria-label="Naija Budget Kitchen home">
+                <img src="images/favicon.svg" alt="" width="45" height="45">
+                <span>Naija Budget Kitchen</span>
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li>
+                        <a href="index.html" aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="recipes.html">Recipes</a>
+                    </li>
+                    <li>
+                        <a href="budget.html">Budget Kitchen</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-label">Welcome to Naija Budget Kitchen</p>
+
+                <h1>Eat Well. Spend Wisely. Cook Nigerian.</h1>
+
+                <p>
+                    Discover delicious Nigerian meals, learn how to prepare
+                    them, and make the most of your food budget without
+                    compromising on taste.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="recipes.html">
+                        Explore Recipes
+                    </a>
+
+                    <a class="button button-secondary" href="budget.html">
+                        Plan Your Budget
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero.webp"
+                    alt="A delicious Nigerian meal of jollof rice, fried plantain, and chicken"
+                    width="700"
+                    height="500"
+                    fetchpriority="high">
+            </div>
+
+        </section>
+
+        <!-- Food Categories -->
+        <section class="categories section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Discover Nigerian Food</p>
+                <h2>Explore Our Food Categories</h2>
+                <p>
+                    Find meal ideas for different occasions, tastes, and
+                    budgets.
+                </p>
+            </div>
+
+            <div class="category-grid">
+
+                <article class="category-card">
+                    <img src="images/categories/rice.webp"
+                        alt="A plate of Nigerian jollof rice"
+                        width="350"
+                        height="230"
+                        loading="lazy">
+
+                    <h3>Rice Dishes</h3>
+
+                    <p>
+                        Discover delicious rice meals, from jollof rice
+                        to local rice dishes.
+                    </p>
+
+                    <a href="recipes.html?category=rice">
+                        Explore Rice Recipes
+                    </a>
+                </article>
+
+                <article class="category-card">
+                    <img src="images/categories/soups.webp"
+                        alt="A bowl of Nigerian vegetable soup"
+                        width="350"
+                        height="230"
+                        loading="lazy">
+
+                    <h3>Soups and Stews</h3>
+
+                    <p>
+                        Explore traditional Nigerian soups and stews
+                        for everyday meals.
+                    </p>
+
+                    <a href="recipes.html?category=soups">
+                        Explore Soups
+                    </a>
+                </article>
+
+                <article class="category-card">
+                    <img src="images/categories/yam and egg sauce.webp"
+                        alt="Nigerian breakfast of yam and egg sauce"
+                        width="350"
+                        height="230"
+                        loading="lazy">
+
+                    <h3>Breakfast Meals</h3>
+
+                    <p>
+                        Find simple and affordable breakfast ideas
+                        to start your day.
+                    </p>
+
+                    <a href="recipes.html?category=breakfast">
+                        Explore Breakfast
+                    </a>
+                </article>
+
+                <article class="category-card">
+                    <img src="images/categories/beans.webp"
+                        alt="A bowl of Nigerian beans porridge"
+                        width="350"
+                        height="230"
+                        loading="lazy">
+
+                    <h3>Beans and Legumes</h3>
+
+                    <p>
+                        Enjoy filling and nutritious meals made with
+                        beans and other legumes.
+                    </p>
+
+                    <a href="recipes.html?category=beans">
+                        Explore Beans Recipes
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Recipes -->
+        <section class="featured-recipes section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Something Delicious</p>
+                <h2>Popular Nigerian Meals</h2>
+                <p>
+                    Get inspired by some popular Nigerian meals you
+                    can prepare at home.
+                </p>
+            </div>
+
+            <div class="featured-grid">
+
+                <article class="recipe-card">
+                    <img src="images/recipes/jollof-rice.webp"
+                        alt="Nigerian jollof rice served with chicken"
+                        width="400"
+                        height="280"
+                        loading="lazy">
+
+                    <div class="recipe-card-content">
+                        <h3>Jollof Rice</h3>
+
+                        <p>
+                            A popular Nigerian rice dish cooked in a
+                            rich tomato and pepper sauce.
+                        </p>
+
+                        <p class="recipe-meta">
+                            <span>45 minutes</span>
+                            <span>Estimated cost: ₦3,500</span>
+                        </p>
+
+                        <a href="recipes.html?recipe=jollof-rice">
+                            View Recipe
+                        </a>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <img src="images/recipes/beans-porridge.webp"
+                        alt="Nigerian beans porridge cooked with palm oil"
+                        width="400"
+                        height="280"
+                        loading="lazy">
+
+                    <div class="recipe-card-content">
+                        <h3>Beans Porridge</h3>
+
+                        <p>
+                            A filling and affordable meal prepared
+                            with beans and selected ingredients.
+                        </p>
+
+                        <p class="recipe-meta">
+                            <span>50 minutes</span>
+                            <span>Estimated cost: ₦2,500</span>
+                        </p>
+
+                        <a href="recipes.html?recipe=beans-porridge">
+                            View Recipe
+                        </a>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <img src="images/recipes/yam-egg.webp"
+                        alt="Boiled yam served with Nigerian egg sauce"
+                        width="400"
+                        height="280"
+                        loading="lazy">
+
+                    <div class="recipe-card-content">
+                        <h3>Yam and Egg Sauce</h3>
+
+                        <p>
+                            A simple Nigerian meal made with boiled
+                            yam and delicious egg sauce.
+                        </p>
+
+                        <p class="recipe-meta">
+                            <span>30 minutes</span>
+                            <span>Estimated cost: ₦2,000</span>
+                        </p>
+
+                        <a href="recipes.html?recipe=yam-egg">
+                            View Recipe
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="section-action">
+                <a class="button button-primary" href="recipes.html">
+                    View All Recipes
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Budget Kitchen Promotion -->
+        <section class="budget-promotion">
+
+            <div class="budget-promotion-content">
+
+                <p class="section-label">Cook Smart. Save More.</p>
+
+                <h2>Good Food Does Not Have to Be Expensive</h2>
+
+                <p>
+                    Working with a limited food budget? Discover affordable
+                    meal ideas, estimate ingredient costs, and make better
+                    food choices for yourself and your family.
+                </p>
+
+                <a class="button button-light" href="budget.html">
+                    Explore Budget Kitchen
+                </a>
+
+            </div>
+
+            <div class="budget-promotion-image">
+                <img src="images/budget-meal.webp"
+                    alt="An affordable Nigerian home-cooked meal"
+                    width="600"
+                    height="400"
+                    loading="lazy">
+            </div>
+
+        </section>
+
+        <!-- Cooking Tips -->
+        <section class="cooking-tips section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Kitchen Inspiration</p>
+                <h2>Simple Ways to Cook on a Budget</h2>
+                <p>
+                    A few practical habits can help you manage your
+                    food expenses.
+                </p>
+            </div>
+
+            <div class="tips-grid">
+
+                <article class="tip-card">
+                    <h3>Plan Your Meals</h3>
+                    <p>
+                        Decide what you want to cook before shopping.
+                        A meal plan helps reduce unnecessary purchases.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Buy What You Need</h3>
+                    <p>
+                        Prepare a shopping list and compare prices
+                        before buying your ingredients.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Use Ingredients Wisely</h3>
+                    <p>
+                        Make the most of available ingredients and
+                        avoid unnecessary food waste.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- About the Website -->
+        <div class="footer-about">
+            <a href="index.html" class="footer-logo">
+                <img src="images/favicon.svg" alt="Naija Budget Kitchen logo" width="45" height="45">
+                <span>Naija Budget Kitchen</span>
+            </a>
+
+            <p>
+                Helping you prepare delicious Nigerian meals without
+                overspending. Discover affordable recipes, practical
+                cooking tips, and budget-friendly meal ideas.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Explore Recipes</a></li>
+                <li><a href="budget.html">Budget Kitchen</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact and Project Information -->
+        <div class="footer-contact">
+            <h2>Project Information</h2>
+            <p><strong>Project:</strong> Naija Budget Kitchen</p>
+            <p><strong>Course:</strong> WDD 131 – Dynamic Web Fundamentals</p>
+            <p><strong>Institution:</strong> BYU-Idaho</p>
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:omisorebayo3@gmail.com">
+                    omisorebayo3@gmail.com
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <p>
+            &copy; <span id="current-year"></span>
+            Naija Budget Kitchen. All rights reserved.
+        </p>
+
+        <p>Designed by Kazeem Bayo Omisore</p>
+
+        <p>WDD 131 – Dynamic Web Fundamentals | BYU-Idaho</p>
+    </div>
+</footer>

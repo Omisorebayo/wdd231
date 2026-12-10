@@ -1,0 +1,975 @@
+/* =========================================
+   NAIJA BUDGET KITCHEN
+   BASE STYLES
+========================================= */
+
+/* =========================================
+   1. CSS VARIABLES
+========================================= */
+
+:root {
+    --primary-color: #176B45;
+    --primary-dark: #105235;
+    --primary-light: #E7F2EB;
+
+    --secondary-color: #D97736;
+    --secondary-dark: #B85E25;
+
+    --background-color: #FFF8E7;
+    --card-color: #FFFFFF;
+    --text-color: #333333;
+    --muted-color: #666666;
+    --border-color: #E5DDCC;
+
+    --heading-font: "Poppins", sans-serif;
+    --body-font: "Roboto", sans-serif;
+
+    --small-radius: 6px;
+    --medium-radius: 12px;
+    --large-radius: 20px;
+
+    --small-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    --medium-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+
+    --content-width: 1200px;
+}
+
+/* =========================================
+   2. GENERAL STYLES
+========================================= */
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p {
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--secondary-dark);
+}
+
+button {
+    border: none;
+}
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+.section-container {
+    width: min(100% - 2rem, var(--content-width));
+    margin-inline: auto;
+}
+
+.section-heading {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 0.7rem;
+}
+
+.section-heading p {
+    max-width: 650px;
+    margin-inline: auto;
+    color: var(--muted-color);
+}
+
+.section-label,
+.hero-label {
+    display: inline-block;
+    margin-bottom: 0.7rem;
+    color: var(--secondary-dark);
+    font-family: var(--heading-font);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   3. ACCESSIBILITY
+========================================= */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 1000;
+    padding: 0.8rem 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: var(--small-radius);
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   4. HEADER AND NAVIGATION
+========================================= */
+
+.site-header {
+    position: relative;
+    z-index: 10;
+    background-color: var(--card-color);
+    box-shadow: var(--small-shadow);
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: min(100% - 2rem, var(--content-width));
+    min-height: 76px;
+    margin-inline: auto;
+}
+
+.site-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.site-logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: transparent;
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    border-radius: var(--small-radius);
+}
+
+.menu-button:hover {
+    background-color: var(--primary-light);
+}
+
+.menu-icon {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 3px;
+    position: relative;
+}
+
+.menu-icon::before,
+.menu-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 26px;
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 3px;
+}
+
+.menu-icon::before {
+    top: -8px;
+}
+
+.menu-icon::after {
+    top: 8px;
+}
+
+.primary-nav {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--card-color);
+    box-shadow: var(--medium-shadow);
+}
+
+.primary-nav.open {
+    display: block;
+}
+
+.primary-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.primary-nav a {
+    display: block;
+    padding: 0.8rem 1rem;
+    color: var(--text-color);
+    font-family: var(--heading-font);
+    font-weight: 500;
+    border-radius: var(--small-radius);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.primary-nav a:hover,
+.primary-nav a[aria-current="page"] {
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+}
+
+/* =========================================
+   5. BUTTONS
+========================================= */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 46px;
+    padding: 0.75rem 1.4rem;
+    background-color: var(--primary-color);
+    color: white;
+    font-family: var(--heading-font);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    border: 2px solid var(--primary-color);
+    border-radius: var(--small-radius);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.button-secondary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.button-secondary:hover {
+    background-color: var(--secondary-dark);
+    border-color: var(--secondary-dark);
+}
+
+.button-outline {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+.button-outline:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* =========================================
+   6. HOMEPAGE HERO
+========================================= */
+
+.hero {
+    display: grid;
+    gap: 2rem;
+    padding-block: 3rem;
+    background-color: var(--primary-light);
+}
+
+.hero-content {
+    width: min(100% - 2rem, var(--content-width));
+    margin-inline: auto;
+}
+
+.hero-content h1 {
+    max-width: 650px;
+    margin-bottom: 1rem;
+    font-size: clamp(2.2rem, 7vw, 3.8rem);
+}
+
+.hero-content p {
+    max-width: 580px;
+    margin-bottom: 1.5rem;
+    color: var(--muted-color);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.hero-image {
+    width: min(100% - 2rem, 650px);
+    max-height: 420px;
+    margin-inline: auto;
+    object-fit: cover;
+    border-radius: var(--large-radius);
+}
+
+/* =========================================
+   7. CATEGORY SECTION
+========================================= */
+
+.categories,
+.featured-recipes,
+.cooking-tips {
+    padding-block: 4rem;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.category-card {
+    overflow: hidden;
+    background-color: var(--card-color);
+    border-radius: var(--medium-radius);
+    box-shadow: var(--small-shadow);
+    transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+}
+
+.category-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.category-card h3 {
+    padding: 1rem;
+    text-align: center;
+}
+
+/* =========================================
+   8. RECIPE CARDS
+========================================= */
+
+.featured-grid,
+.recipe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.recipe-card {
+    overflow: hidden;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--medium-radius);
+    box-shadow: var(--small-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--medium-shadow);
+}
+
+.recipe-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.recipe-card-content {
+    padding: 1.2rem;
+}
+
+.recipe-card h3 {
+    margin-bottom: 0.6rem;
+}
+
+.recipe-card p {
+    margin-bottom: 0.8rem;
+    color: var(--muted-color);
+}
+
+.recipe-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-block: 0.8rem;
+    color: var(--primary-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.recipe-card .button {
+    margin-top: 0.5rem;
+}
+
+/* =========================================
+   9. BUDGET PROMOTION
+========================================= */
+
+.budget-promotion {
+    display: grid;
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+    background-color: var(--primary-light);
+}
+
+.budget-promotion-content {
+    width: min(100%, 550px);
+    margin-inline: auto;
+}
+
+.budget-promotion-content h2 {
+    margin-bottom: 1rem;
+}
+
+.budget-promotion-content p {
+    margin-bottom: 1.2rem;
+    color: var(--muted-color);
+}
+
+.budget-promotion-image {
+    width: min(100%, 550px);
+    max-height: 350px;
+    margin-inline: auto;
+    object-fit: cover;
+    border-radius: var(--large-radius);
+}
+
+/* =========================================
+   10. COOKING TIPS
+========================================= */
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.tip-card {
+    padding: 1.5rem;
+    background-color: var(--card-color);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: var(--small-radius);
+    box-shadow: var(--small-shadow);
+}
+
+.tip-card h3 {
+    margin-bottom: 0.6rem;
+}
+
+.tip-card p {
+    color: var(--muted-color);
+}
+
+/* =========================================
+   11. PAGE HERO AND BREADCRUMBS
+========================================= */
+
+.page-hero {
+    padding: 3rem 1rem;
+    background-color: var(--primary-light);
+    text-align: center;
+}
+
+.page-hero-content {
+    max-width: 750px;
+    margin-inline: auto;
+}
+
+.page-hero h1 {
+    margin-bottom: 0.8rem;
+    font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.page-hero p {
+    color: var(--muted-color);
+}
+
+.breadcrumb {
+    padding-block: 1rem;
+    color: var(--muted-color);
+    font-size: 0.9rem;
+}
+
+.breadcrumb a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   12. RECIPE EXPLORER
+========================================= */
+
+.recipe-explorer {
+    padding-block: 3rem;
+}
+
+.recipe-controls {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 1.2rem;
+    background-color: var(--card-color);
+    border-radius: var(--medium-radius);
+    box-shadow: var(--small-shadow);
+}
+
+.recipe-controls label,
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.recipe-controls input,
+.recipe-controls select,
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-height: 46px;
+    padding: 0.7rem;
+    background-color: white;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--small-radius);
+}
+
+.recipe-controls input:focus,
+.recipe-controls select:focus,
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    outline: 2px solid var(--primary-light);
+}
+
+#recipe-count {
+    margin-bottom: 1rem;
+    color: var(--muted-color);
+    font-weight: 600;
+}
+
+#no-results,
+#empty-favourites {
+    padding: 1.5rem;
+    color: var(--muted-color);
+    text-align: center;
+}
+
+/* =========================================
+   13. FAVOURITES
+========================================= */
+
+.favourites-section {
+    padding-block: 3rem;
+    background-color: var(--primary-light);
+}
+
+.favourites-section h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* =========================================
+   14. RECIPE DIALOG
+========================================= */
+
+.recipe-dialog {
+    width: min(90%, 650px);
+    max-height: 85vh;
+    margin: auto;
+    padding: 1.5rem;
+    overflow-y: auto;
+    background-color: var(--card-color);
+    border: none;
+    border-radius: var(--medium-radius);
+    box-shadow: var(--medium-shadow);
+}
+
+.recipe-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+.recipe-dialog button {
+    margin-top: 1rem;
+}
+
+#close-recipe-dialog {
+    display: block;
+    margin-left: auto;
+    padding: 0.5rem 0.8rem;
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+    border-radius: var(--small-radius);
+    font-weight: 700;
+}
+
+#dialog-recipe-name {
+    margin-block: 1rem;
+}
+
+#dialog-recipe-content img {
+    width: 100%;
+    max-height: 280px;
+    margin-block: 1rem;
+    object-fit: cover;
+    border-radius: var(--medium-radius);
+}
+
+/* =========================================
+   15. BUDGET PAGE SECTIONS
+========================================= */
+
+.budget-introduction,
+.budget-calculator-section,
+.budget-meal-suggestions,
+.meal-planner-section {
+    padding-block: 3.5rem;
+}
+
+/* Keep budget section headings consistent */
+
+.budget-introduction .section-heading,
+.budget-calculator-section .section-heading,
+.budget-meal-suggestions .section-heading,
+.meal-planner-section .section-heading {
+    max-width: 760px;
+    margin: 0 auto 2.5rem;
+}
+
+/* Budget introduction */
+
+.budget-introduction>.section-heading>p {
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+/* Budget benefits */
+
+.budget-benefits {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    background-color: var(--primary-light);
+    border-radius: var(--medium-radius);
+}
+
+.benefit-card {
+    padding: 1.5rem;
+    background-color: var(--card-color);
+    border-radius: var(--medium-radius);
+    box-shadow: var(--small-shadow);
+}
+
+.benefit-card h3 {
+    margin-bottom: 0.6rem;
+}
+
+.benefit-card p {
+    color: var(--muted-color);
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   16. FOOD BUDGET CALCULATOR
+========================================= */
+
+.calculator-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin-inline: auto;
+    align-items: start;
+}
+
+.calculator-information {
+    padding: 0.5rem 0;
+}
+
+.calculator-information h3,
+.meal-planner-information h3 {
+    margin-bottom: 0.8rem;
+}
+
+.calculator-information p,
+.meal-planner-information p {
+    margin-bottom: 0.8rem;
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+.budget-note {
+    padding-left: 1rem;
+    border-left: 3px solid var(--secondary-color);
+    font-size: 0.9rem;
+}
+
+#budget-calculator {
+    display: grid;
+    gap: 1.2rem;
+    width: 100%;
+    max-width: 650px;
+    margin-inline: auto;
+    padding: 1.5rem;
+    background-color: var(--card-color);
+    border-radius: var(--medium-radius);
+    box-shadow: var(--small-shadow);
+}
+
+#calculator-result {
+    margin-top: 0.5rem;
+    padding: 1.2rem;
+    background-color: var(--primary-light);
+    border-left: 4px solid var(--primary-color);
+    border-radius: var(--small-radius);
+}
+
+#budget-summary {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+
+/* =========================================
+   17. AFFORDABLE MEAL SUGGESTIONS
+========================================= */
+
+#budget-meal-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.budget-meal-card {
+    overflow: hidden;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--medium-radius);
+    box-shadow: var(--small-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.budget-meal-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.budget-meal-content {
+    padding: 1.2rem;
+}
+
+.budget-meal-content h3 {
+    margin-bottom: 0.6rem;
+}
+
+.budget-meal-content p {
+    margin-bottom: 0.8rem;
+    color: var(--muted-color);
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   18. WEEKLY MEAL PLANNER
+========================================= */
+
+.meal-planner-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin-inline: auto;
+    align-items: start;
+}
+
+.meal-planner-information {
+    padding: 0.5rem 0;
+}
+
+#meal-planner-form {
+    display: grid;
+    gap: 1.2rem;
+    width: 100%;
+    max-width: 700px;
+    margin-inline: auto;
+    padding: 1.5rem;
+    background-color: var(--card-color);
+    border-radius: var(--medium-radius);
+    box-shadow: var(--small-shadow);
+}
+
+.form-group textarea {
+    min-height: 110px;
+}
+
+#meal-plan-result {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: var(--primary-light);
+    border-radius: var(--medium-radius);
+}
+
+#meal-plan-result h2 {
+    margin-bottom: 1rem;
+}
+
+/* =========================================
+   19. FOOTER
+========================================= */
+
+.site-footer {
+    margin-top: 3rem;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    width: min(100% - 2rem, var(--content-width));
+    margin-inline: auto;
+    padding-block: 3rem;
+}
+
+.footer-about p {
+    max-width: 400px;
+    margin-top: 1rem;
+    color: #E5EEE8;
+}
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: white;
+    font-family: var(--heading-font);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.footer-logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.footer-links h2,
+.footer-contact h2 {
+    margin-bottom: 1rem;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.footer-links ul {
+    display: grid;
+    gap: 0.7rem;
+    list-style: none;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: #E5EEE8;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #FFD29B;
+    text-decoration: underline;
+}
+
+.footer-contact p {
+    margin-bottom: 0.5rem;
+    color: #E5EEE8;
+    overflow-wrap: anywhere;
+}
+
+.footer-bottom {
+    padding: 1.2rem 1rem;
+    background-color: var(--primary-dark);
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin-bottom: 0.4rem;
+    color: #E5EEE8;
+    font-size: 0.85rem;
+}
+
+/* =========================================
+   20. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

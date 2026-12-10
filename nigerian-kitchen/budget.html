@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Information -->
+    <meta name="description"
+        content="Plan your Nigerian food budget, estimate meal costs, and discover affordable meal ideas with Naija Budget Kitchen.">
+
+    <meta name="author" content="Kazeem Bayo Omisore">
+
+    <!-- Open Graph Meta Information -->
+    <meta property="og:title" content="Budget Kitchen | Naija Budget Kitchen">
+    <meta property="og:description"
+        content="Plan your food expenses, estimate meal costs, and discover affordable Nigerian meals.">
+    <meta property="og:type" content="website">
+
+    <title>Budget Kitchen | Naija Budget Kitchen</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/budget.js"></script>
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a class="site-logo" href="index.html" aria-label="Naija Budget Kitchen home">
+                <img src="images/favicon.svg" alt="" width="45" height="45">
+                <span>Naija Budget Kitchen</span>
+            </a>
+
+            <button class="menu-button" id="menu-button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="recipes.html">Recipes</a>
+                    </li>
+                    <li>
+                        <a href="budget.html" aria-current="page">Budget Kitchen</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Page Introduction -->
+        <section class="page-hero budget-hero">
+
+            <div class="page-hero-content">
+                <p class="hero-label">Cook Smart. Save More.</p>
+
+                <h1>Plan Your Food Budget</h1>
+
+                <p>
+                    Eating well does not have to be expensive.
+                    Plan your meals, estimate your food expenses,
+                    and make smarter choices with your money.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb section-container" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li aria-current="page">Budget Kitchen</li>
+            </ol>
+        </nav>
+
+        <!-- Budget Introduction -->
+        <section class="budget-introduction section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Make Your Money Go Further</p>
+
+                <h2>Smart Food Planning Starts Here</h2>
+
+                <p>
+                    Knowing how much you can spend helps you make better
+                    food decisions. Use the tools below to estimate your
+                    meal expenses and plan your meals.
+                </p>
+            </div>
+
+            <div class="budget-benefits">
+
+                <article class="benefit-card">
+                    <h3>Plan Ahead</h3>
+                    <p>
+                        Decide what to cook before shopping and avoid
+                        unnecessary spending.
+                    </p>
+                </article>
+
+                <article class="benefit-card">
+                    <h3>Spend Wisely</h3>
+                    <p>
+                        Set a spending limit and compare estimated
+                        ingredient costs.
+                    </p>
+                </article>
+
+                <article class="benefit-card">
+                    <h3>Reduce Food Waste</h3>
+                    <p>
+                        Make good use of the ingredients you already
+                        have at home.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Food Budget Calculator -->
+        <section class="budget-calculator-section section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Know Your Spending Limit</p>
+                <h2>Food Budget Calculator</h2>
+
+                <p>
+                    Enter your available food budget to see how much
+                    you can plan to spend.
+                </p>
+            </div>
+
+            <div class="calculator-layout">
+
+                <div class="calculator-information">
+
+                    <h3>How Much Can You Spend?</h3>
+
+                    <p>
+                        Enter the amount you have available for food.
+                        The calculator will help you compare your budget
+                        with estimated meal costs.
+                    </p>
+
+                    <p class="budget-note">
+                        Note: Food prices are estimates. Actual costs
+                        may vary depending on your location, market,
+                        season, and ingredient choices.
+                    </p>
+
+                </div>
+
+                <form class="budget-calculator" id="budget-calculator">
+
+                    <div class="form-group">
+                        <label for="available-budget">
+                            Your available budget (₦)
+                        </label>
+
+                        <input type="number" id="available-budget" name="availableBudget" placeholder="e.g. 15000"
+                            min="1" step="100" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget-period">
+                            Budget period
+                        </label>
+
+                        <select id="budget-period" name="budgetPeriod" required>
+                            <option value="daily">Daily</option>
+                            <option value="weekly" selected>Weekly</option>
+                            <option value="monthly">Monthly</option>
+                        </select>
+                    </div>
+
+                    <button class="button button-primary" type="submit">
+                        Calculate My Budget
+                    </button>
+
+                    <div class="calculator-result" id="calculator-result" aria-live="polite" hidden>
+
+                        <h3>Your Budget Summary</h3>
+
+                        <p id="budget-summary"></p>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Affordable Meal Suggestions -->
+        <section class="budget-meal-suggestions section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Affordable Meal Ideas</p>
+
+                <h2>Meals That Can Help You Save</h2>
+
+                <p>
+                    Explore filling Nigerian meals that can be prepared
+                    with affordable ingredients.
+                </p>
+            </div>
+
+            <div class="budget-meal-grid" id="budget-meal-container">
+                <!-- JavaScript generates the six meal cards here. -->
+            </div>
+
+        </section>
+
+        <!-- Weekly Meal Planning Form -->
+        <section class="meal-planner-section section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Organise Your Meals</p>
+                <h2>Create Your Meal Plan</h2>
+
+                <p>
+                    Enter your details to create a simple meal-planning
+                    summary for your household.
+                </p>
+            </div>
+
+            <div class="meal-planner-layout">
+
+                <div class="meal-planner-information">
+
+                    <h3>A Little Planning Goes a Long Way</h3>
+
+                    <p>
+                        A meal plan can help you organise your food
+                        expenses, decide what to cook, and prepare
+                        a shopping list.
+                    </p>
+
+                    <p>
+                        Complete the form to see your meal-planning
+                        details on this page.
+                    </p>
+
+                </div>
+
+                <form class="meal-planner-form" id="meal-planner-form" action="budget.html" method="get">
+
+                    <div class="form-group">
+                        <label for="planner-name">Your name</label>
+
+                        <input type="text" id="planner-name" name="name" placeholder="Enter your name"
+                            autocomplete="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="household-size">
+                            Number of people
+                        </label>
+
+                        <input type="number" id="household-size" name="household" min="1" max="30" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="weekly-budget">
+                            Weekly food budget (₦)
+                        </label>
+
+                        <input type="number" id="weekly-budget" name="weeklyBudget" min="1" step="100"
+                            placeholder="e.g. 20000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="meal-preference">
+                            Preferred meal type
+                        </label>
+
+                        <select id="meal-preference" name="mealPreference" required>
+
+                            <option value="">Select a preference</option>
+                            <option value="Rice dishes">Rice dishes</option>
+                            <option value="Soups and stews">Soups and stews</option>
+                            <option value="Beans and legumes">Beans and legumes</option>
+                            <option value="Breakfast meals">Breakfast meals</option>
+                            <option value="A mixture of meals">A mixture of meals</option>
+
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="meal-notes">
+                            Additional notes (optional)
+                        </label>
+
+                        <textarea id="meal-notes" name="notes" rows="4"
+                            placeholder="Any ingredients or meals you would like to include?"></textarea>
+                    </div>
+
+                    <button class="button button-primary" type="submit">
+                        Create My Meal Plan
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Meal Plan Submission Result -->
+        <section class="meal-plan-result-section section-container" id="meal-plan-result" aria-live="polite" hidden>
+
+            <div class="section-heading">
+                <p class="section-label">Your Planning Summary</p>
+                <h2>Your Meal Plan Details</h2>
+
+                <p>
+                    Here are the details you submitted.
+                </p>
+            </div>
+
+            <div class="meal-plan-result-content" id="meal-plan-result-content">
+                <!-- JavaScript will display submitted form details here. -->
+            </div>
+
+        </section>
+
+        <!-- Cooking Tips -->
+        <section class="cooking-tips section-container">
+
+            <div class="section-heading">
+                <p class="section-label">Better Kitchen Habits</p>
+                <h2>Tips for Managing Your Food Budget</h2>
+
+                <p>
+                    Simple habits can make a difference in how
+                    you spend and use your food money.
+                </p>
+            </div>
+
+            <div class="tips-grid">
+
+                <article class="tip-card">
+                    <h3>Prepare a Shopping List</h3>
+
+                    <p>
+                        Write down the ingredients you need before
+                        going to the market.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Compare Market Prices</h3>
+
+                    <p>
+                        Check prices from different sellers before
+                        making your purchases.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Cook in Useful Portions</h3>
+
+                    <p>
+                        Prepare reasonable portions to reduce
+                        leftovers and food waste.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Recipes Promotion -->
+        <section class="budget-promotion">
+
+            <div class="budget-promotion-content">
+
+                <p class="section-label">Ready to Start Cooking?</p>
+
+                <h2>Find Your Next Affordable Meal</h2>
+
+                <p>
+                    Explore our collection of Nigerian recipes
+                    and discover meals you can prepare at home.
+                </p>
+
+                <a class="button button-light" href="recipes.html">
+                    Explore All Recipes
+                </a>
+
+            </div>
+
+            <div class="budget-promotion-image">
+                <img src="images/budget-meal.webp" alt="A homemade Nigerian meal" width="600" height="400"
+                    loading="lazy">
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- About the Website -->
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="images/favicon.svg" alt="Naija Budget Kitchen logo" width="45" height="45">
+                    <span>Naija Budget Kitchen</span>
+                </a>
+
+                <p>
+                    Helping you prepare delicious Nigerian meals without
+                    overspending. Discover affordable recipes, practical
+                    cooking tips, and budget-friendly meal ideas.
+                </p>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+
+                <h2>Quick Links</h2>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Explore Recipes</a></li>
+                    <li><a href="budget.html">Budget Kitchen</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Contact and Project Information -->
+            <div class="footer-contact">
+
+                <h2>Project Information</h2>
+
+                <p><strong>Project:</strong> Naija Budget Kitchen</p>
+
+                <p><strong>Course:</strong> WDD 131 – Dynamic Web Fundamentals</p>
+
+                <p><strong>Institution:</strong> BYU-Idaho</p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:omisorebayo3@gmail.com">
+                        omisorebayo3@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Naija Budget Kitchen. All rights reserved.
+            </p>
+
+            <p>Designed by Kazeem Bayo Omisore</p>
+
+            <p>WDD 131 – Dynamic Web Fundamentals | BYU-Idaho</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
